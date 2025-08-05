@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+h1 {
+    color: white;
+}
+
+.error{
+    font-size: 40px;
+    color: #fff;
+}

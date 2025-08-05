@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+
+.card{
+    max-width: 350px;
+    min-height: 300px;
+    width: 100%;
+    background-color: rgb(177, 177, 177);
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.3s all ease-in-out;
+}
+.card:hover {
+    background-color: rgb(218, 215, 215);
+    cursor: pointer;
+}
+.active {
+    color: red;
+}
+.img{
+    max-width: 100%;
+}
+.title {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.btn_wrapper{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+.like_btn{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    height: 15px;
+    color: white;
+    transition: 0.3s all ease-in-out;
+}
+.like_btn:hover{
+    color: red;
+}
+.description{
+    margin: 5px 0 10px 0;
+}
+.container {
+    margin-top: 110px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.header_wrapper{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
+.logo {
+    color: aqua;
+    font-size: 27px;
+    font-weight: 700;
+    transition: 0.3s all ease-in-out;
+      :hover {
+        color: rgb(90, 158, 158);
+      }
+}
+.btn{
+    display: flex;
+    gap: 14px;
+    a {
+        font-size: 20px;
+        color:aqua ;
+        font-weight: 600;
+        position: relative;
+        transition: 0.3s all ease-in-out;    
+    }
+}
+.btn a:before{
+            content: "";
+            width: 0;
+            height: 2px;
+            background-color: aqua;
+            position: absolute;
+            bottom: -2px;
+            transition: 0.3s all ease-in-out;
+        }
+.btn a:hover:before{
+            width: 100%;
+        }
+.search {
+    font-size: 19px;
+    border-radius: 6px;
+    border: none;
+    padding: 4px 10px;
+    background-color: grey;
+    color: rgb(206, 203, 203);
+}
+.input{
+    font-size: 19px;
+    border-radius: 6px;
+    border: none;
+    padding: 4px 10px;
+    background-color: grey;
+    color: rgb(206, 203, 203);
+}
+.input::placeholder{
+    color: rgb(206, 203, 203);
+}
+.input:focus{
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+.submit {
+   font-size: 18px;
+   padding: 3px 10px;
+   border-radius: 6px;
+   border: 1px solid grey;
+   background-color: rgb(51, 166, 166);
+}
+.submit:hover {
+    cursor: pointer;
+}
+.year {
+    display: block;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-size: 700;
+}
+ 
